@@ -1,0 +1,6 @@
+{
+  "appId": "com.telecom.outage",
+  "appName": "Outage Commander",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
